@@ -1,0 +1,1 @@
+Se logró arreglar el error que no permitía conectar el servido de manera correcta, ahora se puede continuar con las siguientes entregas y avance del proyecto.
