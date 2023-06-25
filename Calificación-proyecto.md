@@ -1,4 +1,4 @@
-Calificamos el resultado de este proyecto como un éxito a medias.
+Calificamos el resultado de este proyecto como un trabajo a medias.
 
 Esto porque, si bien, se logró levantar la base de datos y el ingreso de fichas,
 no logramos implementar todas las historias de usuario que se plantearon en un inicio.
